@@ -78,6 +78,11 @@ body {
   filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.4));
 }
 
+.hero-logo:nth-child(2) {
+  width: auto;
+  height: min(13vw, 120px);
+}
+
 .welcome-strip {
   width: 100vw;
   max-width: none;
@@ -884,6 +889,11 @@ input {
 
   .hero-logo {
     width: calc(50% - 4px);
+  }
+
+  .hero-logo:nth-child(2) {
+    width: auto;
+    height: min(13vw, 56px);
   }
 
   .welcome-strip {
